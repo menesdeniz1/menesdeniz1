@@ -2,7 +2,9 @@
 
 **Software Engineer · Industrial Computer Vision · C++ & Python**
 
-I build production computer vision and industrial automation software in C++ and Python, and I build games in my own time. For personal projects I direct AI coding agents (Claude Code); each project's README says how it was built.
+[Portfolio](https://portfolio-dgfg.vercel.app) · [LinkedIn](https://www.linkedin.com/in/menesdeniz1) · [Play Devir](https://menesdeniz.itch.io/devir)
+
+I build production computer vision and industrial automation software in C++ and Python, and I build games in my own time. For personal projects I direct AI coding agents (Claude Code); projects built that way are marked below.
 
 **At Kastamonu Entegre (Hayat Holding)** (code is private, it belongs to my employer):
 
@@ -17,8 +19,8 @@ I build production computer vision and industrial automation software in C++ and
 | Project | What it is |
 | --- | --- |
 | [Devir](https://github.com/menesdeniz1/devir) | Published single-player browser strategy game (TypeScript, PixiJS 8): five ages, three AI difficulty levels, a deterministic simulation core with enforced layer boundaries, covered by unit and end-to-end tests. Built by directing AI coding agents. [Play it on itch.io](https://menesdeniz.itch.io/devir). |
-| [TravelPlan](https://github.com/menesdeniz1/travelplan) | Route and fare search for trips within Europe (Python): combines flights with train and bus legs under a search budget and ranks options by total cost and connection risk. Offline replay tests, CI on Ubuntu and Windows. Built by directing AI coding agents. |
-| [KeepMoney](https://github.com/menesdeniz1/keepmoney) | Self-hosted price tracking platform: FastAPI, PostgreSQL, React, a polling worker with SSRF-guarded fetching, Telegram alerts, Docker Compose and GitHub Actions CI. Built by directing AI coding agents. |
-| [docwalk](https://github.com/emindeniz99/docwalk) (contribution) | Added presenter pacing, annotation and map-mode features, and extended remote control, in a Markdown-to-slides web app (TypeScript, React). Built by directing AI coding agents. |
+| [TravelPlan](https://github.com/menesdeniz1/travelplan) | Route and fare search for trips within Europe and Turkey (Python): combines flights with train and bus legs under a search budget and ranks options by total cost, travel time and connection risk. Offline replay tests, CI on Ubuntu and Windows. Built by directing AI coding agents. |
+| [KeepMoney](https://github.com/menesdeniz1/keepmoney) | Self-hosted price tracker for Turkish online stores with price history and budget alerts for single products or whole sets: FastAPI, PostgreSQL, React, a polling worker with SSRF-guarded fetching, Telegram alerts, Docker Compose and GitHub Actions CI. Built by directing AI coding agents. |
+| [docwalk](https://github.com/emindeniz99/docwalk) (contribution) | Open-source contribution to a Markdown-to-slides web app (TypeScript, React): map mode, presenter pacing, annotation features and follower mirroring. Built by directing AI coding agents. |
 
-Coursework: [rating-prediction](https://github.com/menesdeniz1/rating-prediction) (user-based collaborative filtering in C++, with tests and CI) and [Face-Mask Detection](https://github.com/menesdeniz1/face-mask-detection) (team project comparing YOLOv8 and SSD detectors).
+Team coursework: [rating-prediction](https://github.com/menesdeniz1/rating-prediction) (user-based collaborative filtering in C++; I later added tests and CI) and [Face-Mask Detection](https://github.com/menesdeniz1/face-mask-detection) (YOLOv8 and SSD detector experiments).
