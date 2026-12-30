@@ -12,8 +12,8 @@ The code is private and belongs to my employer.
 
 - Built three production vision systems (fiber analysis, parquet defect inspection, panel geometry inspection) as the sole developer through their first production release.
 - **Fiber analysis** is patented and runs in three factories. The patent is held by the employer; I am a named inventor.
-- **Parquet defect inspection** runs on three lines and matches inspectors' pass/fail decisions on 99.83% of test products.
-- **Panel geometry inspection** measures 8 m panels to within 5 mm and runs on one line.
+- **Parquet defect inspection** runs on three lines in two factories and matches inspectors' pass/fail decisions on 99.83% of test products.
+- **Panel geometry inspection** measures the diagonals and squareness of panels up to 8 m long with line-scan cameras; in production on one line.
 - Contributed to a truck load measurement system that fuses four SICK LiDAR streams.
 
 ## Selected projects
