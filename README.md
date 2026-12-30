@@ -2,7 +2,7 @@
 
 **Software Engineer · Computer Vision · Industrial Automation · Full-Stack**
 
-[Portfolio](https://portfolio-dgfg.vercel.app) · [LinkedIn](https://www.linkedin.com/in/menesdeniz1) · [Play Devir](https://menesdeniz.itch.io/devir)
+[Portfolio](https://menesdeniz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/menesdeniz1) · [Play Devir](https://menesdeniz.itch.io/devir)
 
 I build software end to end: vision and automation systems that run on factory lines, the desktop interfaces their operators use, and web apps, backends and dashboards. Mostly in C++, Python and TypeScript. In my own time I also build games.
 
